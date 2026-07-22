@@ -11,12 +11,12 @@ const getImage = (fileName: string) => {
 
 const assets = {
   navbar: {
-    logo: getImage('safetrace'),
-    logoMobile: getImage('safetrace'),
-    logoCompact: getImage('safetrace'),
+    logo: getImage('disbunak-logo'),
+    logoMobile: getImage('disbunak-logo'),
+    logoCompact: getImage('disbunak-logo'),
   },
   login: {
-    logo: getImage('safetrace'),
+    logo: getImage('disbunak-logo'),
     background: getImage('login-bg'),
     partnership: getImage('partnership'),
   },

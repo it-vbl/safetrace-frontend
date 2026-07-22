@@ -1,7 +1,7 @@
 const brand = {
-  appName: 'Safetrace',
+  appName: 'Disbunak',
   appDescription: 'Sistem Informasi Perkebunan',
-  metaTitle: 'Safetrace - Dashboard',
+  metaTitle: 'Disbunak',
   colors: {
     primary: '#167D3C',
     secondary: '#157F3D',
