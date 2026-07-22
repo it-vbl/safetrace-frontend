@@ -1,6 +1,6 @@
-# Safetrace - Frontend
+# Disbunak Kalbar
 
-Safetrace adalah aplikasi frontend open-source berbasis Sistem Informasi Geografis (GIS) untuk dashboard ketertelusuran (traceability) perkebunan. Frontend ini dapat dihubungkan ke backend REST API Anda sendiri untuk mengelola data petani, perkebunan, dokumen STDB, kepatuhan GAP, dan layer peta interaktif.
+Adalah aplikasi frontend open-source berbasis Sistem Informasi Geografis (GIS) untuk dashboard ketertelusuran (traceability) perkebunan. Frontend ini dapat dihubungkan ke backend REST API Anda sendiri untuk mengelola data petani, perkebunan, dokumen STDB, kepatuhan GAP, dan layer peta interaktif.
 
 ## Fitur Utama
 
