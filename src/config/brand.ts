@@ -1,7 +1,7 @@
 const brand = {
-  appName: 'Disbunak',
+  appName: 'Disbunak Kalbar',
   appDescription: 'Sistem Informasi Perkebunan',
-  metaTitle: 'Disbunak',
+  metaTitle: 'Disbunak Kalbar',
   colors: {
     primary: '#167D3C',
     secondary: '#157F3D',
